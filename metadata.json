@@ -1,0 +1,6 @@
+{
+  "name": "Vishwa Spare Parts",
+  "description": "Spare parts billing, inventory, and instant WhatsApp receipt generation app for Vishwa Spare Parts (විශ්ව ස්පෙයාර් පාට්ස්).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
